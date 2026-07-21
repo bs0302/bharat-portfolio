@@ -14,7 +14,7 @@
     "lucide-react": "latest",
     "react": "latest",
     "react-dom": "latest",
-    "tailwindcss": "^3.4.17",
+    "tailwindcss": "^4.3.3",
     "vite": "latest"
   },
   "devDependencies": {
