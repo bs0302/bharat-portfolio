@@ -1,0 +1,14 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Bharat Gadekar Portfolio</title>
+  <desc id="desc">Open Graph preview image for Bharat Gadekar, Full Stack Software Engineer.</desc>
+  <rect width="1200" height="630" fill="#09090B"/>
+  <rect x="72" y="72" width="1056" height="486" rx="28" fill="#0F1115" stroke="#27272A" stroke-width="2"/>
+  <circle cx="994" cy="136" r="120" fill="#3B82F6" fill-opacity=".22"/>
+  <circle cx="928" cy="482" r="170" fill="#EC4899" fill-opacity=".14"/>
+  <text x="120" y="178" fill="#93C5FD" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="4">FULL STACK SOFTWARE ENGINEER</text>
+  <text x="120" y="304" fill="#FAFAFA" font-family="Inter, Arial, sans-serif" font-size="86" font-weight="900">Bharat Gadekar</text>
+  <text x="120" y="382" fill="#D4D4D8" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="500">React, TypeScript, Python, FastAPI, Node.js, AI Agents</text>
+  <text x="120" y="476" fill="#A1A1AA" font-family="JetBrains Mono, Consolas, monospace" font-size="24">bharatgadekar.com</text>
+  <rect x="932" y="398" width="112" height="112" rx="24" fill="#18181B" stroke="#3B82F6" stroke-width="2"/>
+  <text x="961" y="470" fill="#FAFAFA" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="900">BG</text>
+</svg>

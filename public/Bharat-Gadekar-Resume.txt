@@ -1,0 +1,16 @@
+Bharat Gadekar
+Full Stack Developer | Python Developer | FastAPI Developer | AI-Assisted Developer | MERN Stack Developer
+Location: Nashik, Maharashtra, India
+
+Core Stack
+Python, JavaScript, TypeScript, Java, React, HTML, CSS, Bootstrap, Tailwind CSS, Node.js, Express.js, FastAPI, REST APIs, JWT Authentication, MongoDB, MySQL, PostgreSQL
+
+Developer Tools
+Git, GitHub, VS Code, Postman, Cursor AI, Claude, GitHub Copilot, Gemini, Codex, Antigravity
+
+AI-Assisted Development
+Prompt engineering, generative AI, OpenAI APIs, LLMs, and modern AI-assisted software delivery workflows.
+
+Current Projects
+Disha Educare
+Nestify

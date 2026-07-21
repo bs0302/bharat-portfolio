@@ -1,0 +1,22 @@
+{
+  "id": "/",
+  "name": "Bharat Gadekar Portfolio",
+  "short_name": "Bharat",
+  "description": "Full Stack Software Engineer portfolio featuring React, TypeScript, Node.js, FastAPI, MongoDB, and AI software projects.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#09090b",
+  "background_color": "#09090b"
+}
