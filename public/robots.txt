@@ -7,4 +7,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://bharatgadekar.com/sitemap.xml
+Sitemap: https://bharat-portfolio-kohl.vercel.app/sitemap.xml

@@ -3,7 +3,7 @@
 [![Production CI/CD Gate](https://github.com/bs0302/portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/bs0302/portfolio/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Vercel Deployment](https://img.shields.io/badge/Vercel-Deployed-000000?style=flat&logo=vercel&logoColor=white)](https://bharatgadekar.com)
+[![Vercel Deployment](https://img.shields.io/badge/Vercel-Deployed-000000?style=flat&logo=vercel&logoColor=white)](https://https://bharat-portfolio-kohl.vercel.app)
 
 > An enterprise-grade, highly scalable software engineering portfolio. Architected for 100/100 Lighthouse performance, WCAG 2.2 AA accessibility, and production-ready DevOps standards.
 

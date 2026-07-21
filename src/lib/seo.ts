@@ -2,7 +2,8 @@ import { caseStudies } from "../data/projects";
 import { profile, socialLinks } from "../data/profile";
 
 export const seoConfig = {
-  siteUrl: "https://bharatgadekar.com",
+  //siteUrl: "https://https://bharat-portfolio-kohl.vercel.app",
+  siteUrl: "https://bharat-portfolio-kohl.vercel.app",
   siteName: "Bharat Gadekar Portfolio",
   title: "Bharat Gadekar | Full Stack Software Engineer",
   description:
@@ -12,7 +13,7 @@ export const seoConfig = {
   author: "Bharat Gadekar",
   locale: "en_IN",
   themeColor: "#09090b",
-  image: "https://bharatgadekar.com/og-image.svg",
+  image: "https://https://bharat-portfolio-kohl.vercel.app/og-image.svg",
 };
 
 const sectionTitles: Record<string, string> = {

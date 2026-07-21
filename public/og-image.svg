@@ -8,7 +8,7 @@
   <text x="120" y="178" fill="#93C5FD" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="4">FULL STACK SOFTWARE ENGINEER</text>
   <text x="120" y="304" fill="#FAFAFA" font-family="Inter, Arial, sans-serif" font-size="86" font-weight="900">Bharat Gadekar</text>
   <text x="120" y="382" fill="#D4D4D8" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="500">React, TypeScript, Python, FastAPI, Node.js, AI Agents</text>
-  <text x="120" y="476" fill="#A1A1AA" font-family="JetBrains Mono, Consolas, monospace" font-size="24">bharatgadekar.com</text>
+  <text x="120" y="476" fill="#A1A1AA" font-family="JetBrains Mono, Consolas, monospace" font-size="24">https://bharat-portfolio-kohl.vercel.app</text>
   <rect x="932" y="398" width="112" height="112" rx="24" fill="#18181B" stroke="#3B82F6" stroke-width="2"/>
   <text x="961" y="470" fill="#FAFAFA" font-family="Inter, Arial, sans-serif" font-size="40" font-weight="900">BG</text>
 </svg>
